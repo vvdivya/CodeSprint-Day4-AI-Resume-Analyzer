@@ -85,6 +85,8 @@ if st.button("Analyze Resume"):
     else:
         try:
             client = genai.Client(api_key=api_key)
+            #Creates Gemini AI connection.
+            #Uses API key authentication.
 
             prompt = f"""
             You are an ATS resume expert recruiter.
@@ -99,8 +101,8 @@ if st.button("Analyze Resume"):
             Provide:
 
             1. ATS Score out of 100
-            2. 3 Resume Strengths
-            3. 3 Missing Skills / Keywords
+            2. Resume Strengths
+            3. Missing Skills / Keywords
             4. ATS Optimization Suggestions
             5. One Career Advice Sentence
             """
